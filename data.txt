@@ -1,0 +1,42 @@
+{
+  "report_metadata": {
+    "title": "The Year of Impact: 2025 Media Trends",
+    "publisher": "dentsu",
+    "edition": "15th annual edition"
+  },
+  "market_growth_data": {
+    "retail_media_growth_rate": "12.7%",
+    "ctv_ad_spend_cagr_2026": "18.3%",
+    "programmatic_digital_buying_share": "75%"
+  },
+  "consumer_insights": {
+    "us_positive_ai_impact_view": "51%",
+    "eu_brands_disclose_ai_requirement": "84%",
+    "gen_z_influencer_shopping_likelihood": "2x more likely than older generations",
+    "google_searches_zero_click_rate": "60%",
+    "global_consumers_expecting_embedded_ai_10_years": "75%",
+    "consumers_want_brands_to_surprise_them": "81%",
+    "consumers_believe_ai_helps_equal_world": "43%"
+  },
+  "cmo_priorities": {
+    "cmo_challenges_emerging_tech_integration": "28%",
+    "cmo_intend_increase_short_form_content": "85%",
+    "cmo_intend_increase_influencer_marketing": "82%",
+    "cmo_intend_increase_livestream_content": "81%",
+    "cmo_regard_attention_as_critical_metric": "86%",
+    "cmo_already_using_attention_metrics": "87%",
+    "cmo_mitigating_carbon_emissions": "45%",
+    "cmo_unsure_streaming_vs_broadcast_effectiveness": "48%",
+    "cmo_see_supply_chain_inequity_as_major_challenge": "22%"
+  },
+  "case_study_benchmarks": {
+    "klarna_ai_assistant_chats_1_month": "2.3 million",
+    "klarna_profit_improvement_estimate": "$40 million",
+    "amazon_ad_revenue_last_4_quarters": "> $50 billion",
+    "netflix_one_piece_views_2h_2023": "72 million",
+    "suits_licensed_viewed_hours_2h_2023": "1.5 billion",
+    "super_bowl_2024_us_viewers": "123.7 million",
+    "prime_video_global_audience": "> 200 million",
+    "tiktok_global_merchants": "> 15 million"
+  }
+}
